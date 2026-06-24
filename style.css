@@ -1,0 +1,149 @@
+.logo img {
+    max-height: 50px;
+    width: auto;
+    display: block;
+}
+
+body {
+            background-color: #000000; /* Fondo negro */
+            color: #f8f7f4;            /* Color dorado clásico */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- CABECERA Y MENÚ --- */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #b8953f; /* Línea dorada divisoria */
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 24px;
+        }
+
+        .nav-links a {
+            color: #b8953f;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff; /* Al pasar el mouse, brilla en blanco */
+        }
+
+        /* --- ÁREA DE CONTENIDO (Layout en dos columnas) --- */
+        .content-area {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .left-section, .right-section {
+            flex: 1; /* Distribuye el espacio equitativamente */
+        }
+
+        .heading {
+            font-size: 42px;
+            margin-top: 0;
+        }
+
+        /* --- FORMULARIO Y BUZÓN --- */
+        .contact-form h2 {
+            margin-top: 0;
+        }
+
+        /* Estilos para las cajas de texto y el buzón */
+        input[type="text"], 
+        input[type="email"], 
+        textarea {
+            width: 100%;
+            background-color: #111111; /* Fondo gris muy oscuro para los inputs */
+            border: 1px solid #b8953f;  /* Borde dorado */
+            color: #ffffff;            /* Texto escrito por el usuario en blanco para que se lea bien */
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            box-sizing: border-box; /* Evita que se deformen los tamaños */
+        }
+
+        /* Botón Enviar */
+        button[type="submit"] {
+            background-color: #b8953f; /* Botón dorado */
+            color: #000000;            /* Texto negro dentro del botón */
+            border: none;
+            padding: 12px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            width: 100%;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #b8953f; /* Dorado más claro al pasar el mouse */
+        }
+
+        /* --- FOOTER (Redes Sociales abajo) --- */
+        footer {
+            border-top: 1px solid #b8953f;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .social-media h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .social-media ul {
+            list-style: none; /* Quita los puntitos de la lista */
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px; /* Separa las redes de forma horizontal */
+        }
+
+        .social-media a {
+            color: #b8953f;
+            text-decoration: none;
+        }
+
+        .social-media a:hover {
+            color: #ffffff;
+        }
+        /* Agrega o modifica esto en tu archivo style.css */
+
+body {
+    
+            background-image: url('/logo/Gemini_Generated_Image_ult36xult36xult3.png'); /* Reemplaza 'tu-imagen.png' por el nombre y ruta real de tu archivo */
+
+    
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; 
+
+    
+            background-color: #1a1a1a; 
+}
+
+
+.container {
+            background-color: rgba(5, 5, 5, 0.9); /* Fondo blanco con 90% de opacidad */
+            padding: 20px;
+            border-radius: 10px; /* Bordes redondeados opcionales */
+}
